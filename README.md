@@ -65,9 +65,11 @@ The button supports advertising interval configuration from `5` to `3600` second
 
 ## OTA Upgrade
 
-- Select a non-empty `.bin` firmware file; other formats are not supported.
+- **Official verification** is the default. Download the `.bin` for your device from the official releases. The page needs internet access to check the file's SHA-256 against the release and identify its target model from the release tag, such as `PSBT03-v1.0.3`. [Official GitHub Releases](https://github.com/athom-tech/bthome-sensor/releases)
+- For your own firmware, switch to **Custom firmware**, select the `.bin`, and choose the model it was built for. This mode works without GitHub and uses your model selection to check the connected device. Select the model again whenever you change files.
+- In both modes the page reads the device model over Bluetooth again before erasing. It stops before erasing if the model cannot be read or differs from the target.
 - The tool checks the device's image capacity, erases one block at a time using its reported block size, and pads the final partial 4-byte word with `0xFF` before writing and verifying.
-- Configuration controls, device queries, and firmware file selection are disabled during the upgrade. Disconnect remains available, but interrupts the upgrade.
+- Configuration controls, device queries, and firmware settings are disabled during the upgrade. Disconnect remains available and interrupts the upgrade.
 - Do not disconnect Bluetooth
 - Do not close or refresh the page
 - Do not switch device type

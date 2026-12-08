@@ -175,10 +175,24 @@
   <div class="card">
     <h2 data-i18n="section.ota">Firmware Upgrade (OTA)</h2>
     <div class="row flex">
-      <label data-i18n="label.firmware">Firmware</label>
+      <label for="presence-ota-mode" data-i18n="ota.mode">Firmware mode</label>
+      <select id="presence-ota-mode" autocomplete="off">
+        <option value="official" data-i18n="ota.modeOfficial">Official verification</option>
+        <option value="custom" data-i18n="ota.modeCustom">Custom firmware</option>
+      </select>
+    </div>
+    <div class="row flex">
+      <label for="presence-ota-file" data-i18n="label.firmware">Firmware</label>
       <input type="file" id="presence-ota-file" accept=".bin" style="flex:1;">
     </div>
-    <div class="row muted" id="presence-ota-file-info"></div>
+    <div class="row muted" id="presence-ota-file-info" role="status"></div>
+    <div class="row" id="presence-ota-target-row" hidden>
+      <label for="presence-ota-target-model" data-i18n="ota.targetModel">Target model</label>
+      <select id="presence-ota-target-model" autocomplete="off" disabled>
+        <option value="" data-i18n="ota.selectModel">Select a model</option>
+      </select>
+      <p class="warn" data-i18n="ota.customHint">Custom firmware skips official verification. Use a file built for the selected model.</p>
+    </div>
     <div class="row flex">
       <button id="presence-btn-ota-info" disabled data-i18n="button.otaInfo">Query Device</button>
       <button id="presence-btn-ota-start" disabled data-i18n="button.otaStart">Start Upgrade</button>
@@ -188,7 +202,7 @@
       <progress id="presence-ota-progress" value="0" max="100" style="width:100%; height:20px; display:none;"></progress>
     </div>
     <div class="row muted" id="presence-ota-status"></div>
-    <p class="warn" data-i18n="ota.hint">Select a .bin firmware file then click "Start Upgrade". Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.</p>
+    <p class="warn" data-i18n="ota.hint">Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.</p>
   </div>
 
   <div class="card">
@@ -281,10 +295,24 @@
   <div class="card">
     <h2 data-i18n="section.ota">Firmware Upgrade (OTA)</h2>
     <div class="row flex">
-      <label data-i18n="label.firmware">Firmware</label>
+      <label for="door-ota-mode" data-i18n="ota.mode">Firmware mode</label>
+      <select id="door-ota-mode" autocomplete="off">
+        <option value="official" data-i18n="ota.modeOfficial">Official verification</option>
+        <option value="custom" data-i18n="ota.modeCustom">Custom firmware</option>
+      </select>
+    </div>
+    <div class="row flex">
+      <label for="door-ota-file" data-i18n="label.firmware">Firmware</label>
       <input type="file" id="door-ota-file" accept=".bin" style="flex:1;">
     </div>
-    <div class="row muted" id="door-ota-file-info"></div>
+    <div class="row muted" id="door-ota-file-info" role="status"></div>
+    <div class="row" id="door-ota-target-row" hidden>
+      <label for="door-ota-target-model" data-i18n="ota.targetModel">Target model</label>
+      <select id="door-ota-target-model" autocomplete="off" disabled>
+        <option value="" data-i18n="ota.selectModel">Select a model</option>
+      </select>
+      <p class="warn" data-i18n="ota.customHint">Custom firmware skips official verification. Use a file built for the selected model.</p>
+    </div>
     <div class="row flex">
       <button id="door-btn-ota-info" disabled data-i18n="button.otaInfo">Query Device</button>
       <button id="door-btn-ota-start" disabled data-i18n="button.otaStart">Start Upgrade</button>
@@ -294,7 +322,7 @@
       <progress id="door-ota-progress" value="0" max="100" style="width:100%; height:20px; display:none;"></progress>
     </div>
     <div class="row muted" id="door-ota-status"></div>
-    <p class="warn" data-i18n="ota.hint">Select a .bin firmware file then click "Start Upgrade". Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.</p>
+    <p class="warn" data-i18n="ota.hint">Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.</p>
   </div>
 
   <div class="card">
@@ -367,10 +395,24 @@
   <div class="card">
     <h2 data-i18n="section.ota">Firmware Upgrade (OTA)</h2>
     <div class="row flex">
-      <label data-i18n="label.firmware">Firmware</label>
+      <label for="button-ota-mode" data-i18n="ota.mode">Firmware mode</label>
+      <select id="button-ota-mode" autocomplete="off">
+        <option value="official" data-i18n="ota.modeOfficial">Official verification</option>
+        <option value="custom" data-i18n="ota.modeCustom">Custom firmware</option>
+      </select>
+    </div>
+    <div class="row flex">
+      <label for="button-ota-file" data-i18n="label.firmware">Firmware</label>
       <input type="file" id="button-ota-file" accept=".bin" style="flex:1;">
     </div>
-    <div class="row muted" id="button-ota-file-info"></div>
+    <div class="row muted" id="button-ota-file-info" role="status"></div>
+    <div class="row" id="button-ota-target-row" hidden>
+      <label for="button-ota-target-model" data-i18n="ota.targetModel">Target model</label>
+      <select id="button-ota-target-model" autocomplete="off" disabled>
+        <option value="" data-i18n="ota.selectModel">Select a model</option>
+      </select>
+      <p class="warn" data-i18n="ota.customHint">Custom firmware skips official verification. Use a file built for the selected model.</p>
+    </div>
     <div class="row flex">
       <button id="button-btn-ota-info" disabled data-i18n="button.otaInfo">Query Device</button>
       <button id="button-btn-ota-start" disabled data-i18n="button.otaStart">Start Upgrade</button>
@@ -380,7 +422,7 @@
       <progress id="button-ota-progress" value="0" max="100" style="width:100%; height:20px; display:none;"></progress>
     </div>
     <div class="row muted" id="button-ota-status"></div>
-    <p class="warn" data-i18n="ota.hint">Select a .bin firmware file then click "Start Upgrade". Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.</p>
+    <p class="warn" data-i18n="ota.hint">Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.</p>
   </div>
 
   <div class="card">
@@ -413,8 +455,11 @@ const OTA_SERVICE_UUID = 0xFEE0;
 const OTA_CHAR_UUID    = 0xFEE1;
 const OTA_CMD_PROM = 0x80, OTA_CMD_ERASE = 0x81, OTA_CMD_VERIFY = 0x82, OTA_CMD_END = 0x83, OTA_CMD_INFO = 0x84;
 const OTA_CHUNK_SIZE = 240, OTA_ADDR_BASE = 0x1000 / 16, IMAGE_MAX = 216 * 1024;
+const OTA_MODELS = ['PSBT03', 'SS01-DTH', 'WS01'];
+const DEVICE_INFO_SERVICE_UUID = 0x180a;
+const MODEL_NUMBER_UUID = 0x2a24;
 const LANG_STORAGE_KEY = 'bthome-config-lang';
-const GITHUB_RELEASES_API = 'https://api.github.com/repos/athom-tech/bthome-sensor/releases?per_page=100';
+const GITHUB_RELEASES_API = 'https://api.github.com/repos/athom-tech/bthome-sensor/releases';
 
 const INTERVAL_RANGES = {
   presence: { min: 10, max: 600 },
@@ -530,7 +575,26 @@ const I18N = {
     'label.firmware': 'Firmware',
     'button.otaInfo': 'Query Device',
     'button.otaStart': 'Start Upgrade',
-    'ota.hint': 'Select a .bin firmware file then click "Start Upgrade". Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.',
+    'ota.hint': 'Do not disconnect or close the page during the upgrade. The device will reboot automatically after completion.',
+    'ota.mode': 'Firmware mode',
+    'ota.modeOfficial': 'Official verification',
+    'ota.modeCustom': 'Custom firmware',
+    'ota.targetModel': 'Target model',
+    'ota.selectModel': 'Select a model',
+    'ota.customHint': 'Custom firmware skips official verification. Use a file built for the selected model.',
+    'ota.checkingFile': 'Checking the firmware against official releases…',
+    'ota.customFile': 'Selected {file}',
+    'ota.fileModel': '{file} · Target model {firmwareModel}',
+    'ota.fileModelMatch': '{file} · Target model matches connected device ({firmwareModel})',
+    'ota.fileModelMismatch': '{file} · Target model {firmwareModel} does not match connected device {deviceModel}',
+    'ota.fileDeviceModelUnknown': '{file} · Target model {firmwareModel}. Could not read the connected device model.',
+    'ota.checkingDeviceModel': 'Checking the connected device model…',
+    'ota.deviceModelUnknown': 'Could not read the connected device model. Reconnect and try again.',
+    'ota.deviceModelMismatch': 'Target model {firmwareModel} does not match connected device {deviceModel}',
+    'ota.hashFailed': 'Could not calculate the firmware SHA-256 checksum',
+    'ota.releaseLookupFailed': 'Could not check official firmware releases on GitHub. Check your connection and select the file again.',
+    'ota.unrecognizedFirmware': 'This firmware does not match any official release. Download the .bin for your device from GitHub Releases.',
+    'ota.ambiguousFirmware': 'This firmware is listed for multiple device models. Its target model could not be verified.',
     'ota.noService': 'Device does not support OTA service',
     'ota.infoFailed': 'OTA query failed: {message}',
     'ota.querying': 'Querying device info...',
@@ -554,7 +618,8 @@ const I18N = {
     'ota.invalidResponse': 'Invalid OTA response length (command 0x{command}, received {length} bytes)',
     'ota.disconnected': 'Bluetooth disconnected during OTA',
     'ota.configBlocked': 'Configuration stopped because OTA is running',
-    'confirm.ota': 'Start OTA upgrade? Do not disconnect during the process.',
+    'confirm.ota': 'Start OTA upgrade for {model}? Do not disconnect during the process.',
+    'confirm.otaCustom': 'Install custom firmware {file} on {model}? Confirm that this file was built for this model. Do not disconnect during the upgrade.',
     'section.responseLog': 'Response Log',
     'button.clearLog': 'Clear Log',
     'section.maintenance': 'Maintenance',
@@ -675,7 +740,26 @@ const I18N = {
     'label.firmware': '固件文件',
     'button.otaInfo': '查询设备',
     'button.otaStart': '开始升级',
-    'ota.hint': '选择 .bin 固件文件后点击"开始升级"。升级过程中请勿断开连接或关闭页面。升级完成后设备将自动重启。',
+    'ota.hint': '升级过程中请勿断开连接或关闭页面。升级完成后设备将自动重启。',
+    'ota.mode': '固件模式',
+    'ota.modeOfficial': '官方验证',
+    'ota.modeCustom': '自定义固件',
+    'ota.targetModel': '目标型号',
+    'ota.selectModel': '请选择型号',
+    'ota.customHint': '自定义固件跳过官方验证。请使用专为所选型号构建的文件。',
+    'ota.checkingFile': '正在与官方发布的固件比对…',
+    'ota.customFile': '已选择 {file}',
+    'ota.fileModel': '{file} · 目标型号 {firmwareModel}',
+    'ota.fileModelMatch': '{file} · 目标型号与已连接设备匹配（{firmwareModel}）',
+    'ota.fileModelMismatch': '{file} · 目标型号 {firmwareModel} 与已连接设备型号 {deviceModel} 不匹配',
+    'ota.fileDeviceModelUnknown': '{file} · 目标型号 {firmwareModel}。无法读取已连接设备的型号。',
+    'ota.checkingDeviceModel': '正在确认已连接设备的型号…',
+    'ota.deviceModelUnknown': '无法读取已连接设备的型号。请重新连接后再试。',
+    'ota.deviceModelMismatch': '目标型号 {firmwareModel} 与已连接设备型号 {deviceModel} 不匹配',
+    'ota.hashFailed': '无法计算固件的 SHA-256 摘要',
+    'ota.releaseLookupFailed': '无法从 GitHub 核对官方固件。请检查网络后重新选择文件。',
+    'ota.unrecognizedFirmware': '此固件与任何官方发布的固件均不匹配。请从 GitHub Releases 下载对应型号的 .bin 文件。',
+    'ota.ambiguousFirmware': '此固件对应多个设备型号，无法确认其适用型号。',
     'ota.noService': '设备不支持 OTA 服务',
     'ota.infoFailed': 'OTA 查询失败: {message}',
     'ota.querying': '正在查询设备信息...',
@@ -699,7 +783,8 @@ const I18N = {
     'ota.invalidResponse': 'OTA 响应长度错误 (命令 0x{command}，收到 {length} 字节)',
     'ota.disconnected': 'OTA 期间蓝牙连接已断开',
     'ota.configBlocked': 'OTA 正在运行，配置操作已停止',
-    'confirm.ota': '确认开始 OTA 升级？升级过程中请勿断开连接。',
+    'confirm.ota': '确认升级 {model} 的固件？升级过程中请勿断开连接。',
+    'confirm.otaCustom': '确认将自定义固件 {file} 写入 {model}？请确认该文件是为此型号构建的。升级过程中请勿断开连接。',
     'section.responseLog': '响应日志',
     'button.clearLog': '清空日志',
     'section.maintenance': '维护',
@@ -793,6 +878,66 @@ function otaParseInfo(bytes) {
   return { imageSize, blockSize, chip: view.getUint16(7, true) };
 }
 
+async function readDeviceModel(service) {
+  const characteristic = await service.getCharacteristic(MODEL_NUMBER_UUID);
+  const value = await characteristic.readValue();
+  return new TextDecoder('utf-8', { fatal: true }).decode(value)
+    .replace(/^[\s\0]+|[\s\0]+$/g, '').toUpperCase();
+}
+
+function getFirmwareReleaseModel(release) {
+  if (!release || release.draft || release.prerelease || typeof release.tag_name !== 'string') return null;
+  const match = release.tag_name.match(/^(.+)-v\d+\.\d+\.\d+$/i);
+  const model = match?.[1].toUpperCase();
+  return OTA_MODELS.includes(model) ? model : null;
+}
+
+async function fetchFirmwareReleases() {
+  const pageSize = 100;
+  const signal = AbortSignal.timeout(10000);
+  const releases = [];
+  for (let page = 1; ; page++) {
+    const resp = await fetch(`${GITHUB_RELEASES_API}?per_page=${pageSize}&page=${page}`, {
+      headers: { 'Accept': 'application/vnd.github+json' }, signal, cache: 'no-cache'
+    });
+    if (!resp.ok) throw makeI18nError('ota.releaseLookupFailed');
+    const batch = await resp.json();
+    if (!Array.isArray(batch)) throw makeI18nError('ota.releaseLookupFailed');
+    releases.push(...batch);
+    if (batch.length < pageSize) return releases;
+  }
+}
+
+async function identifyOtaFirmware(data) {
+  let digest;
+  try {
+    const hash = await crypto.subtle.digest('SHA-256', data);
+    digest = `sha256:${bytesToHex(new Uint8Array(hash)).toLowerCase()}`;
+  } catch (e) {
+    throw makeI18nError('ota.hashFailed');
+  }
+
+  let releases;
+  try {
+    releases = await fetchFirmwareReleases();
+  } catch (e) {
+    throw makeI18nError('ota.releaseLookupFailed');
+  }
+  const models = new Set();
+  for (const release of releases) {
+    const model = getFirmwareReleaseModel(release);
+    if (model && Array.isArray(release.assets) && release.assets.some(asset =>
+      asset?.state === 'uploaded' && typeof asset.name === 'string' && /\.bin$/i.test(asset.name) &&
+      asset.size === data.byteLength && asset.digest === digest
+    )) {
+      models.add(model);
+    }
+  }
+  if (models.size === 0) throw makeI18nError('ota.unrecognizedFirmware');
+  if (models.size > 1) throw makeI18nError('ota.ambiguousFirmware');
+  return models.values().next().value;
+}
+
 /* Firmware update detection: compare the device version against GitHub Releases. */
 function parseSemver(str) {
   const m = String(str || '').match(/(\d+)\.(\d+)(?:\.(\d+))?/);
@@ -808,19 +953,13 @@ function compareSemver(a, b) {
 }
 
 async function fetchLatestRelease(model) {
+  if (!model) return null;
   try {
-    const resp = await fetch(GITHUB_RELEASES_API, { headers: { 'Accept': 'application/vnd.github+json' } });
-    if (!resp.ok) return null;
-    const releases = await resp.json();
-    if (!Array.isArray(releases)) return null;
-    const needle = String(model || '').toLowerCase();
+    const releases = await fetchFirmwareReleases();
     let best = null;
     for (const rel of releases) {
-      if (rel.draft || rel.prerelease) continue;
-      const label = ((rel.tag_name || '') + ' ' + (rel.name || '')).toLowerCase();
-      if (needle && label.indexOf(needle) === -1) continue;
-      const ver = parseSemver(rel.tag_name || rel.name);
-      if (!ver) continue;
+      if (getFirmwareReleaseModel(rel) !== model) continue;
+      const ver = parseSemver(rel.tag_name);
       if (!best || compareSemver(ver, best.ver) > 0) {
         best = { ver, url: rel.html_url || '' };
       }
@@ -839,12 +978,16 @@ class DeviceController {
     this.device = null;
     this.server = null;
     this.chars = {};
+    this.connecting = false;
+    this.connectionSequence = 0;
+    this.modelNumber = '';
     this.lastNotify = null;
     this.lastNotifyResolve = null;
     this.radarWritesPending = new Set();
     this.statusState = { key: 'status.disconnected', kind: 'disconnected', vars: {} };
     this.feedbackStates = {};
-    this.otaFileData = null;
+    this.otaMode = 'official';
+    this.otaFile = null;
     this.otaFileSelection = 0;
     this.otaRunning = false;
     this.otaSequence = 0;
@@ -927,15 +1070,20 @@ class DeviceController {
   }
 
   setUiConnected(connected) {
-    const canConfigure = connected && !this.otaRunning;
+    const ready = connected && !this.connecting;
+    const canConfigure = ready && !this.otaRunning;
     const canOta = canConfigure && this.chars.ota && !this.otaQueryRunning;
+    const targetModel = this.getOtaTargetModel();
     const commonIds = ['btn-read-key', 'btn-write-key', 'btn-factory', 'btn-reboot'];
     commonIds.forEach(id => this.setControlDisabled(id, !canConfigure));
-    this.setControlDisabled('btn-connect', connected || this.otaRunning || !bluetoothSupported);
-    this.setControlDisabled('btn-disconnect', !connected);
+    this.setControlDisabled('btn-connect', connected || this.connecting || this.otaRunning || !bluetoothSupported);
+    this.setControlDisabled('btn-disconnect', !ready);
     this.setControlDisabled('btn-ota-info', !canOta);
-    this.setControlDisabled('btn-ota-start', !(canOta && this.otaFileData));
+    this.setControlDisabled('btn-ota-start', !(canOta && targetModel && targetModel === this.modelNumber));
+    this.setControlDisabled('ota-mode', this.otaRunning);
     this.setControlDisabled('ota-file', this.otaRunning);
+    this.setControlDisabled('ota-target-model', this.otaRunning || this.otaMode !== 'custom' || !this.otaFile);
+    this.renderOtaFileInfo(ready, targetModel);
 
     if (this.type === 'presence') {
       ['btn-read-params', 'btn-apply-params', 'btn-radar-init', 'btn-send-at', 'btn-radar-reset']
@@ -963,12 +1111,17 @@ class DeviceController {
   clearDeviceInfo() {
     this.el('fw-version').textContent = '';
     this.el('fw-version-row').style.display = 'none';
-    this.el('model-number').textContent = '';
-    this.el('model-number-row').style.display = 'none';
+    this.setDeviceModel('');
     this.reportUnsupported = false;
     this.renderReportUnsupported();
     this.fwUpdateState = null;
     this.renderFwUpdate();
+  }
+
+  setDeviceModel(model) {
+    this.modelNumber = model;
+    this.el('model-number').textContent = model;
+    this.el('model-number-row').style.display = model ? 'block' : 'none';
   }
 
   renderFwUpdate() {
@@ -995,11 +1148,11 @@ class DeviceController {
     row.style.display = 'block';
   }
 
-  async checkFirmwareUpdate(currentStr, model) {
+  async checkFirmwareUpdate(currentStr, model, connectionSequence) {
     const current = parseSemver(currentStr);
     if (!current) return;
     const latest = await fetchLatestRelease(model);
-    if (!latest) return;
+    if (!latest || this.connectionSequence !== connectionSequence || this.modelNumber !== model) return;
     const latestVer = parseSemver(latest.version);
     if (latestVer && compareSemver(latestVer, current) > 0) {
       this.fwUpdateState = { latest: latest.version, current: current.join('.'), url: latest.url };
@@ -1010,37 +1163,43 @@ class DeviceController {
   }
 
   async readDeviceInfo() {
+    const connectionSequence = this.connectionSequence;
+    let disService;
     try {
-      const disService = await this.server.getPrimaryService(0x180a);
+      disService = await this.server.getPrimaryService(DEVICE_INFO_SERVICE_UUID);
+    } catch (e) {
+      return;
+    }
+
+    const model = await readDeviceModel(disService).catch(() => '');
+    if (this.connectionSequence !== connectionSequence || !this.isConnected()) return;
+    this.setDeviceModel(model);
+
+    try {
       const fwChar = await disService.getCharacteristic(0x2a26);
       const fwVal = await fwChar.readValue();
+      if (this.connectionSequence !== connectionSequence || !this.isConnected()) return;
       const fwStr = new TextDecoder().decode(fwVal);
       this.el('fw-version').textContent = fwStr;
       this.el('fw-version-row').style.display = 'block';
-      let modelStr = '';
-      try {
-        const modelChar = await disService.getCharacteristic(0x2a24);
-        const modelVal = await modelChar.readValue();
-        modelStr = new TextDecoder().decode(modelVal);
-        this.el('model-number').textContent = modelStr;
-        this.el('model-number-row').style.display = 'block';
-      } catch (e) {
-        this.el('model-number').textContent = '';
-        this.el('model-number-row').style.display = 'none';
-      }
-      /* Non-blocking firmware update check; failures stay silent. */
-      this.checkFirmwareUpdate(fwStr, modelStr);
+      this.checkFirmwareUpdate(fwStr, model, connectionSequence);
     } catch (e) {
-      this.clearDeviceInfo();
+      /* The device model is available independently of the firmware revision. */
     }
   }
 
   async connect() {
+    if (this.connecting || this.otaRunning || this.isConnected()) return;
+    const connectionSequence = ++this.connectionSequence;
+    this.connecting = true;
+    this.clearDeviceInfo();
+    this.setUiConnected(false);
+    let connected = false;
     try {
       this.setStatusKey('status.scanning', 'disconnected');
       this.device = await navigator.bluetooth.requestDevice({
         filters: [{ services: [SERVICE_UUID] }],
-        optionalServices: [OTA_SERVICE_UUID, 0x180a]
+        optionalServices: [OTA_SERVICE_UUID, DEVICE_INFO_SERVICE_UUID]
       });
       this.device.addEventListener('gattserverdisconnected', this.onDisconnected);
       this.setStatusKey('status.connecting', 'disconnected');
@@ -1090,19 +1249,30 @@ class DeviceController {
       }
 
       await this.readDeviceInfo();
+      if (this.connectionSequence !== connectionSequence || !this.isConnected()) return;
       this.setStatusKey('status.connected', 'connected', { name: this.device.name || '' });
-      this.setUiConnected(true);
       this.log(t('log.connectSuccess'));
+      connected = true;
     } catch (e) {
+      if (this.connectionSequence !== connectionSequence) return;
+      this.device?.removeEventListener('gattserverdisconnected', this.onDisconnected);
+      if (this.isConnected()) this.device.gatt.disconnect();
+      this.device = null;
+      this.server = null;
+      this.chars = {};
       this.setStatusKey('status.error', 'error', { message: getErrorText(e) });
-      this.setUiConnected(false);
       this.log(t('log.connectFailed', { message: getErrorText(e) }));
+    } finally {
+      this.connecting = false;
+      this.setUiConnected(connected && this.isConnected());
     }
   }
 
-  onDisconnected() {
+  onDisconnected(event) {
+    if (event.target !== this.device) return;
+    this.connectionSequence++;
+    this.device.removeEventListener('gattserverdisconnected', this.onDisconnected);
     this.setStatusKey('status.disconnectedAfter', 'disconnected');
-    this.setUiConnected(false);
     this.clearDeviceInfo();
     this.log(t('log.deviceDisconnected'));
     this.device = null;
@@ -1110,6 +1280,7 @@ class DeviceController {
     this.chars = {};
     this.lastNotify = null;
     this.lastNotifyResolve = null;
+    this.setUiConnected(false);
   }
 
   disconnect() {
@@ -1416,22 +1587,49 @@ class DeviceController {
     el.value = Math.round(pct);
   }
 
-  async otaWriteRead(data, readDelay, expectedLength = 2, timeout = 5000) {
-    const otaDevice = this.device;
-    const characteristic = this.chars.ota;
-    const ensureConnected = () => {
-      if (!this.isConnected() || this.device !== otaDevice || !characteristic) {
-        throw makeI18nError('ota.disconnected');
-      }
+  getOtaTargetModel() {
+    if (!this.otaFile) return '';
+    if (this.otaMode === 'official') return this.otaFile.verifiedModel;
+    const model = this.el('ota-target-model').value;
+    return OTA_MODELS.includes(model) ? model : '';
+  }
+
+  renderOtaFileInfo(connected, targetModel) {
+    if (!this.otaFile) return;
+    const { name, data } = this.otaFile;
+    const vars = {
+      file: `${name} (${data.byteLength} B)`, firmwareModel: targetModel, deviceModel: this.modelNumber
     };
-    ensureConnected();
+    if (!targetModel) {
+      this.setFeedback('ota-file-info', 'ota.customFile', 'row muted', vars);
+    } else if (!connected) {
+      this.setFeedback('ota-file-info', 'ota.fileModel', 'row muted', vars);
+    } else if (!this.modelNumber) {
+      this.setFeedback('ota-file-info', 'ota.fileDeviceModelUnknown', 'row err', vars);
+    } else if (targetModel !== this.modelNumber) {
+      this.setFeedback('ota-file-info', 'ota.fileModelMismatch', 'row err', vars);
+    } else {
+      this.setFeedback('ota-file-info', 'ota.fileModelMatch', 'row ok', vars);
+    }
+  }
+
+  ensureOtaConnection(connectionSequence) {
+    if (this.connectionSequence !== connectionSequence || !this.isConnected() || !this.chars.ota) {
+      throw makeI18nError('ota.disconnected');
+    }
+  }
+
+  async otaWriteRead(data, readDelay, expectedLength = 2, timeout = 5000) {
+    const connectionSequence = this.connectionSequence;
+    const characteristic = this.chars.ota;
+    this.ensureOtaConnection(connectionSequence);
     await characteristic.writeValueWithResponse(new Uint8Array(data));
     await sleep(readDelay);
     const deadline = Date.now() + timeout;
     while (Date.now() < deadline) {
-      ensureConnected();
+      this.ensureOtaConnection(connectionSequence);
       const resp = await characteristic.readValue();
-      ensureConnected();
+      this.ensureOtaConnection(connectionSequence);
       const bytes = new Uint8Array(resp.buffer, resp.byteOffset, resp.byteLength);
       if (bytes.length === expectedLength) return bytes;
       if (bytes.length !== 0) {
@@ -1471,16 +1669,21 @@ class DeviceController {
   }
 
   async startOTA() {
-    if (!this.otaFileData || !this.chars.ota || !this.isConnected() || this.otaRunning || this.otaQueryRunning) return;
-    if (!confirm(t('confirm.ota'))) return;
+    const file = this.otaFile;
+    const targetModel = this.getOtaTargetModel();
+    if (!file || !targetModel || targetModel !== this.modelNumber || !this.chars.ota || !this.isConnected() ||
+        this.connecting || this.otaRunning || this.otaQueryRunning) return;
+    const confirmKey = this.otaMode === 'custom' ? 'confirm.otaCustom' : 'confirm.ota';
+    if (!confirm(t(confirmKey, { model: targetModel, file: file.name }))) return;
 
+    const connectionSequence = this.connectionSequence;
     this.otaRunning = true;
     this.otaSequence++;
     this.setUiConnected(this.isConnected());
     this.clearFeedback('ota-feedback');
 
     try {
-      const totalBytes = this.otaFileData.byteLength;
+      const totalBytes = file.data.byteLength;
       if (totalBytes === 0) throw makeI18nError('ota.invalidFile');
       if (totalBytes > IMAGE_MAX) {
         throw makeI18nError('ota.fileTooLarge', { size: totalBytes, max: IMAGE_MAX });
@@ -1488,15 +1691,27 @@ class DeviceController {
       // Flash writes require whole words; use erased bytes for the final partial word.
       const firmware = new Uint8Array(Math.ceil(totalBytes / 4) * 4);
       firmware.fill(0xFF);
-      firmware.set(new Uint8Array(this.otaFileData));
+      firmware.set(new Uint8Array(file.data));
 
-      // Finish an already dispatched radar write before sending any OTA commands.
+      // Finish an already dispatched radar write before the OTA preflight reads.
       await Promise.all(this.radarWritesPending);
+      this.ensureOtaConnection(connectionSequence);
+      this.otaSetStatus(t('ota.checkingDeviceModel'));
+      const deviceModel = await this.server.getPrimaryService(DEVICE_INFO_SERVICE_UUID)
+        .then(readDeviceModel).catch(() => '');
+      this.ensureOtaConnection(connectionSequence);
+      this.setDeviceModel(deviceModel);
+      if (!deviceModel) throw makeI18nError('ota.deviceModelUnknown');
+      if (deviceModel !== targetModel) {
+        throw makeI18nError('ota.deviceModelMismatch', { firmwareModel: targetModel, deviceModel });
+      }
+
       this.otaSetStatus(t('ota.querying'));
       const infoBuf = new Uint8Array(20);
       infoBuf[0] = OTA_CMD_INFO;
       infoBuf[1] = 0x00;
       const infoResp = await this.otaWriteRead(infoBuf, 200, 20);
+      this.ensureOtaConnection(connectionSequence);
       const { imageSize, blockSize } = otaParseInfo(infoResp);
       if (firmware.length > imageSize) {
         throw makeI18nError('ota.fileTooLarge', { size: totalBytes, max: imageSize });
@@ -1571,7 +1786,7 @@ class DeviceController {
       endBuf[1] = 0x00;
       endBuf[2] = 0x00;
       endBuf[3] = 0x00;
-      if (!this.isConnected()) throw makeI18nError('ota.disconnected');
+      this.ensureOtaConnection(connectionSequence);
       const finishingDevice = this.device;
       const characteristic = this.chars.ota;
       try {
@@ -1599,39 +1814,54 @@ class DeviceController {
     }
   }
 
-  onOtaFileSelected(event) {
-    if (this.otaRunning) return;
-    const selection = ++this.otaFileSelection;
-    const file = event.target.files[0];
-    this.otaFileData = null;
-    this.el('ota-file-info').textContent = '';
+  resetOtaFile() {
+    this.otaFileSelection++;
+    this.otaFile = null;
+    this.el('ota-target-model').value = '';
+    this.clearFeedback('ota-file-info');
     this.clearFeedback('ota-feedback');
     this.setUiConnected(this.isConnected());
+  }
+
+  onOtaModeChanged(event) {
+    const mode = event.target.value;
+    if (this.otaRunning || mode === this.otaMode || (mode !== 'official' && mode !== 'custom')) return;
+    this.otaMode = mode;
+    this.el('ota-target-row').hidden = mode !== 'custom';
+    this.el('ota-file').value = '';
+    this.resetOtaFile();
+  }
+
+  async onOtaFileSelected(event) {
+    if (this.otaRunning) return;
+    this.resetOtaFile();
+    const selection = this.otaFileSelection;
+    const input = event.target;
+    const file = input.files[0];
+    const official = this.otaMode === 'official';
     if (!file) return;
-    if (!/\.bin$/i.test(file.name) || file.size === 0) {
-      this.setFeedback('ota-feedback', 'ota.invalidFile', 'err');
-      return;
-    }
-    if (file.size > IMAGE_MAX) {
-      this.setFeedback('ota-feedback', 'ota.fileTooLarge', 'err', { size: file.size, max: IMAGE_MAX });
-      return;
-    }
-    const reader = new FileReader();
-    reader.onload = e => {
-      if (selection !== this.otaFileSelection) return;
-      if (!e.target.result || e.target.result.byteLength === 0) {
-        this.setFeedback('ota-feedback', 'ota.invalidFile', 'err');
-        return;
+    try {
+      if (!/\.bin$/i.test(file.name) || file.size === 0) throw makeI18nError('ota.invalidFile');
+      if (file.size > IMAGE_MAX) {
+        throw makeI18nError('ota.fileTooLarge', { size: file.size, max: IMAGE_MAX });
       }
-      this.otaFileData = e.target.result;
-      this.el('ota-file-info').textContent = `${file.name} (${this.otaFileData.byteLength} bytes / ${(this.otaFileData.byteLength / 1024).toFixed(1)} KB)`;
-      this.setUiConnected(this.isConnected());
-    };
-    reader.onerror = () => {
+      if (official) this.setFeedback('ota-file-info', 'ota.checkingFile', 'row muted');
+      let data;
+      try {
+        data = await file.arrayBuffer();
+      } catch (e) {
+        throw makeI18nError('ota.fileReadFailed', { message: getErrorText(e) });
+      }
       if (selection !== this.otaFileSelection) return;
-      this.setFeedback('ota-feedback', 'ota.fileReadFailed', 'err', { message: getErrorText(reader.error) });
-    };
-    reader.readAsArrayBuffer(file);
+      const verifiedModel = official ? await identifyOtaFirmware(data) : '';
+      if (selection !== this.otaFileSelection) return;
+      this.otaFile = { name: file.name, data, verifiedModel };
+      this.setUiConnected(this.isConnected());
+    } catch (e) {
+      if (selection !== this.otaFileSelection) return;
+      this.setFeedbackError('ota-file-info', e, 'row err');
+      input.value = '';
+    }
   }
 
   bindEvents() {
@@ -1652,6 +1882,21 @@ class DeviceController {
     });
     this.el('btn-reboot').addEventListener('click', () => {
       if (confirm(t('confirm.reboot'))) this.ctrlOp(0x03);
+    });
+    const otaMode = this.el('ota-mode');
+    otaMode.value = this.otaMode;
+    otaMode.addEventListener('change', event => this.onOtaModeChanged(event));
+    const otaTarget = this.el('ota-target-model');
+    for (const model of OTA_MODELS) {
+      const option = document.createElement('option');
+      option.value = model;
+      option.textContent = model;
+      otaTarget.append(option);
+    }
+    otaTarget.value = '';
+    otaTarget.addEventListener('change', () => {
+      this.clearFeedback('ota-feedback');
+      this.setUiConnected(this.isConnected());
     });
     this.el('ota-file').addEventListener('change', event => this.onOtaFileSelected(event));
     this.el('btn-ota-info').addEventListener('click', () => this.otaQueryInfo());

@@ -29,6 +29,7 @@ build/
 .pio/
 .pioenvs/
 .piolibdeps/
+tests/
 
 # Python cache files
 __pycache__/
