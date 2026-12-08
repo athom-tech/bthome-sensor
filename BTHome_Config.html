@@ -268,13 +268,13 @@
     <h2 data-i18n="section.doorInterval">Report Interval</h2>
     <div class="row flex">
       <label data-i18n="label.interval">Interval</label>
-      <input type="number" id="door-report-interval" min="30" max="3600" step="1" value="" placeholder="30-3600" style="width:100px;">
+      <input type="number" id="door-report-interval" min="3" max="3600" step="1" value="" placeholder="3-3600" style="width:100px;">
       <span data-i18n="label.seconds">sec</span>
       <button id="door-btn-read-interval" disabled data-i18n="button.readInterval">Read</button>
       <button id="door-btn-write-interval" disabled data-i18n="button.writeInterval">Apply and Save</button>
       <span id="door-interval-feedback"></span>
     </div>
-    <p class="warn" data-i18n="doorInterval.hint">How often temperature, humidity, battery and door state are reported (30-3600 seconds). Default 60 s. Persists after power off.</p>
+    <p class="warn" data-i18n="doorInterval.hint">How often temperature, humidity, battery and door state are reported (3-3600 seconds). Default 60 s. Persists after power off.</p>
     <p class="warn" id="door-interval-unsupported" style="display:none;" data-i18n="door.reportUnsupported">This firmware does not support the report interval setting; please upgrade the firmware first.</p>
   </div>
 
@@ -418,7 +418,7 @@ const GITHUB_RELEASES_API = 'https://api.github.com/repos/athom-tech/bthome-sens
 
 const INTERVAL_RANGES = {
   presence: { min: 10, max: 600 },
-  door: { min: 30, max: 3600 },
+  door: { min: 3, max: 3600 },
   button: { min: 5, max: 3600 }
 };
 
@@ -524,7 +524,7 @@ const I18N = {
     'log.writeDebounce': 'Wrote debounce: {value} ms',
     'log.writeDebounceFailed': 'Write debounce failed: {message}',
     'section.doorInterval': 'Report Interval',
-    'doorInterval.hint': 'How often temperature, humidity, battery and door state are reported (30-3600 seconds). Default 60 s. Persists after power off.',
+    'doorInterval.hint': 'How often temperature, humidity, battery and door state are reported (3-3600 seconds). Default 60 s. Persists after power off.',
     'door.reportUnsupported': 'This firmware does not support the report interval setting; please upgrade the firmware first.',
     'section.ota': 'Firmware Upgrade (OTA)',
     'label.firmware': 'Firmware',
@@ -669,7 +669,7 @@ const I18N = {
     'log.writeDebounce': '写入防抖时间: {value} ms',
     'log.writeDebounceFailed': '写入防抖时间失败: {message}',
     'section.doorInterval': '上报间隔',
-    'doorInterval.hint': '周期上报温湿度、电量和门磁状态的间隔（30-3600 秒）。默认 60 秒，断电后保持。',
+    'doorInterval.hint': '周期上报温湿度、电量和门磁状态的间隔（3-3600 秒）。默认 60 秒，断电后保持。',
     'door.reportUnsupported': '当前固件不支持上报间隔设置，请先升级固件。',
     'section.ota': '固件升级 (OTA)',
     'label.firmware': '固件文件',
